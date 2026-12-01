@@ -10,6 +10,15 @@ Application web de chatbot intelligent capable de répondre aux questions des ag
 ![FAISS](https://img.shields.io/badge/FAISS-Vector%20Search-orange)
 
 ---
+## ⚠️ IMPORTANT – DONNÉES DE DÉMONSTRATION
+
+**Les fichiers présents dans les dossiers `documents/` et `uploads/` sont fournis uniquement à titre d'exemple.**
+
+- 📁 `documents/` : contient des documents fictifs utilisés pour tester le fonctionnement du chatbot RAG.
+- 📁 `uploads/` : contient des fichiers de démonstration utilisés pour illustrer le processus d'importation et de traitement des documents.
+
+**Aucune donnée réelle, personnelle ou confidentielle n'est utilisée.** Ces fichiers sont exclusivement destinés aux tests et à la démonstration du projet.
+
 
 ## Table des matières
 
