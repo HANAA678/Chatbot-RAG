@@ -171,23 +171,6 @@ Ouvrez ensuite `http://localhost:5000` dans votre navigateur et posez vos questi
 4. **Génération** : les passages retrouvés sont injectés dans le prompt envoyé à **GPT-4o**, qui rédige une réponse fondée sur ces extraits.
 5. **Affichage** : la réponse est renvoyée à l'interface web Flask.
 
-## Résultats et limites
-
-- Le chatbot répond à partir des documents internes fournis, sans réentraîner de modèle.
-- La qualité des réponses dépend de la qualité du découpage et de la pertinence des passages retrouvés.
-- Le modèle ne peut pas répondre si l'information est absente des documents.
-
-<!-- Ajoutez ici vos résultats réels : nombre de documents indexés, temps de réponse moyen, captures d'écran, exemples de questions et réponses. -->
-
-## Améliorations possibles
-
-- Afficher les **sources** (document et page) sous chaque réponse.
-- Gérer l'historique de conversation pour les questions de suivi.
-- Évaluer la qualité des réponses (jeu de questions de test, métriques RAG).
-- Tester d'autres stratégies de découpage et un reranking des passages.
-- Supporter d'autres formats (Word, HTML) et la mise à jour automatique de l'index.
-- Ajouter l'authentification des utilisateurs et un déploiement avec Docker.
-
 ## Auteure
 
 **Hanaa Kachoub**, élève ingénieure en Data Science et Informatique, FST Mohammedia
