@@ -31,9 +31,7 @@ Application web de chatbot intelligent capable de répondre aux questions des ag
 7. [Configuration](#configuration)
 8. [Utilisation](#utilisation)
 9. [Fonctionnement du pipeline RAG](#fonctionnement-du-pipeline-rag)
-10. [Résultats et limites](#résultats-et-limites)
-11. [Améliorations possibles](#améliorations-possibles)
-12. [Auteure](#auteure)
+10. [Auteure](#auteure)
 
 ---
 
